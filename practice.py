@@ -14,6 +14,7 @@ from selenium.webdriver.ie.service import Service
 service = Service(r"C:\MyFiles\IEWebDriver\IEDriverServer_x64_4.14.0\IEDriverServer.exe")
 driver = webdriver.Ie(service=service)
 
+driver.set_page_load_timeout(10)
 driver.get("https://www.google.com")
 print("Opened Google successfully!")
 driver.quit()
